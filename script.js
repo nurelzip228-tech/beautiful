@@ -1,0 +1,1 @@
+const form=document.querySelector('#booking-form');form.addEventListener('submit',e=>{e.preventDefault();document.querySelector('#notice').textContent='Форма заполнена. Для фактической отправки и сохранения заявки подключите серверный обработчик.';});const date=document.querySelector('input[type=date]');date.min=new Date().toISOString().slice(0,10);

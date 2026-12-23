@@ -1,0 +1,1 @@
+Beautiful static site. Upload index.html, styles.css, script.js and images/ to your static hosting root. Replace placeholder prices, phone and opening hours in index.html. IMPORTANT: booking form is front-end only and does not save submissions; connect a server endpoint or form provider for real booking storage.
